@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activa Sport - Segmento 1: Deporte Continuo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 1. ENCABEZADO -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="logo-group">
+          <img
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='10' fill='%2310B981'/><path d='M11 22l6 6 12-14' stroke='white' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+            alt="Logotipo Activa Sport"
+            class="logo-img"
+          />
+          <div class="brand-info">
+            <span class="brand-name">Activa Sport</span>
+            <span class="screen-subtitle">Segmento 1 · Deporte Continuo</span>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" aria-label="Notificaciones">
+            <span aria-hidden="true">🔔</span>
+            <span class="notif-dot" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="icon-btn" aria-label="Perfil">
+            <span aria-hidden="true">👤</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <!-- 2. TÍTULO Y ESTADO -->
+      <section class="page-hero">
+        <h1>Entrena a ritmo continuo</h1>
+        <p class="status-banner">⚡ 4 sesiones completadas esta semana · Canchas y tiempos listos</p>
+      </section>
+
+      <!-- 3. BUSCADOR Y CHIPS -->
+      <section class="search-section">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" placeholder="Buscar rutinas, canchas o horarios..." aria-label="Buscar" />
+        </div>
+        <div class="chips-row">
+          <button type="button" class="chip active">🏃 Running</button>
+          <button type="button" class="chip">🎾 Pádel</button>
+          <button type="button" class="chip">🏋️ Fuerza</button>
+        </div>
+      </section>
+
+      <!-- 4. CONTENIDO PRINCIPAL -->
+      <section class="card">
+        <h2 class="section-title">⏱️ Rutina y Disponibilidad Rápida</h2>
+        <p style="font-size: 0.9em; color: #475569;">
+          Nivel Intermedio / Avanzado · Cargas progresivas, cronómetro de series y canchas reglamentarias con horario extendido.
+        </p>
+        <button type="button" class="btn-primary">⚡ Comenzar mi reserva</button>
+      </section>
+
+      <!-- 5. RECUADRO IA -->
+      <section id="ai-box" class="ai-box">
+        <span class="ai-tag">✨ Sugerido por IA</span>
+        <p style="font-weight: 700; color: #0F2C59;">
+          Ajusta tu sesión de hoy a 45 min de ritmo tempo para mantener tu carga semanal en zona óptima.
+        </p>
+        <div class="ai-actions">
+          <button type="button" id="btn-ai-why" class="btn-outline">❓ ¿Por qué?</button>
+          <button type="button" id="btn-ai-accept" class="btn-primary">✓ Aceptar</button>
+          <button type="button" id="btn-ai-dismiss" class="btn-secondary">✕ Descartar</button>
+        </div>
+        <div id="ai-explanation" class="ai-explanation">
+          Tu historial muestra 3 días de alta intensidad; un bloque tempo controla la fatiga y conserva el volumen.
+        </div>
+        <p id="ai-feedback" class="ai-feedback"></p>
+      </section>
+    </main>
+
+    <!-- 6. NAVEGACIÓN INFERIOR (3 SEGMENTOS) -->
+    <footer class="bottom-nav">
+      <a href="index.html" class="nav-item active" aria-current="page">
+        <span aria-hidden="true">⚡</span>
+        <span>Deporte Continuo</span>
+      </a>
+      <a href="segmento2.html" class="nav-item">
+        <span aria-hidden="true">🌱</span>
+        <span>Inicio Gradual</span>
+      </a>
+      <a href="segmento3.html" class="nav-item">
+        <span aria-hidden="true">♿</span>
+        <span>Movilidad</span>
+      </a>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

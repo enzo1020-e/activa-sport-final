@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activa Sport - Segmento 3: Dificultades de Movilidad</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 1. ENCABEZADO CON BOTONES EXTRA DE ACCESIBILIDAD -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="logo-group">
+          <img
+            src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='10' fill='%2310B981'/><path d='M11 22l6 6 12-14' stroke='white' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+            alt="Logotipo Activa Sport"
+            class="logo-img"
+          />
+          <div class="brand-info">
+            <span class="brand-name">Activa Sport</span>
+            <span class="screen-subtitle">Segmento 3 · Dificultades de Movilidad</span>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="icon-btn" aria-label="Notificaciones">
+            <span aria-hidden="true">🔔</span>
+          </button>
+          <button type="button" class="icon-btn" aria-label="Perfil">
+            <span aria-hidden="true">👤</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="a11y-toolbar" role="toolbar" aria-label="Accesibilidad visual">
+        <button type="button" id="btn-font-plus" class="a11y-btn">🔍 A+</button>
+        <button type="button" id="btn-font-minus" class="a11y-btn">🔎 A-</button>
+        <button type="button" id="btn-high-contrast" class="a11y-btn">🌓 Alto contraste</button>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <!-- 2. TÍTULO Y ESTADO -->
+      <section class="page-hero">
+        <h1>Espacios y rutinas accesibles</h1>
+        <p class="status-banner">♿ Sedes con rampas, ascensores, estacionamiento reservado y apoyo asistido</p>
+      </section>
+
+      <!-- 3. BUSCADOR Y CHIPS -->
+      <section class="search-section">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" placeholder="Buscar sedes accesibles o sesiones adaptadas..." aria-label="Buscar" />
+        </div>
+        <div class="chips-row">
+          <button type="button" class="chip active">♿ Sin escalones</button>
+          <button type="button" class="chip">🏊 Hidroterapia / Piscina</button>
+          <button type="button" class="chip">🪑 Ejercicios en silla</button>
+        </div>
+      </section>
+
+      <!-- 4. CONTENIDO PRINCIPAL: RESERVA ACCESIBLE EN 3 PASOS -->
+      <section>
+        <h2 class="section-title">🛤️ Reserva accesible en 3 pasos</h2>
+        <div class="progress-box" style="margin-bottom: 12px;">
+          <div class="progress-header">
+            <span id="step-progress-heading">Actividad y modalidad</span>
+            <span id="step-progress-badge" class="progress-percent">Paso 1 de 3 · 33%</span>
+          </div>
+          <div class="progress-track">
+            <div id="step-progress-fill" class="progress-fill" style="width: 33%;"></div>
+          </div>
+        </div>
+
+        <div id="step-1" class="card">
+          <div class="form-group">
+            <label for="activity-select" class="form-label">Actividad adaptada</label>
+            <select id="activity-select" class="form-select">
+              <option value="Movilidad y estiramiento asistido">Movilidad y estiramiento asistido</option>
+              <option value="Natación / Acuaterapia adaptada">Natación / Acuaterapia adaptada (rampa a piscina)</option>
+              <option value="Ejercicios de fuerza en silla">Ejercicios de fuerza en silla</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="venue-select" class="form-label">Sede accesible verificada</label>
+            <select id="venue-select" class="form-select">
+              <option value="Sede San Borja · Acceso PMR total">Sede San Borja · Rampa 6%, ascensor amplio y baño adaptado</option>
+              <option value="Sede Jesús María · Ingreso nivel cero">Sede Jesús María · Ingreso a nivel cero y asistencia en puerta</option>
+            </select>
+          </div>
+
+          <ul class="access-checklist">
+            <li>✓ Ruta libre de barreras desde estacionamiento reservado</li>
+            <li>✓ Instructor capacitado en movilidad reducida disponible</li>
+          </ul>
+
+          <div class="option-pills">
+            <button type="button" class="pill-choice selected" data-modality="Con apoyo de instructor y recepción">
+              <span>🤝 Apoyo en recepción</span>
+              <span class="acc-badge">Sin costo extra</span>
+            </button>
+            <button type="button" class="pill-choice" data-modality="Con acompañante o independencia">
+              <span>👥 Con acompañante</span>
+              <span style="font-size: 0.78em;">Pase libre acompañante</span>
+            </button>
+          </div>
+
+          <button type="button" id="btn-next-2" class="btn-primary">Comenzar mi reserva</button>
+        </div>
+
+        <div id="step-2" class="card hidden-step">
+          <div class="form-group">
+            <label for="session-date" class="form-label">Día y horario de baja afluencia</label>
+            <input type="date" id="session-date" class="form-input" value="2026-12-16" />
+          </div>
+          <div class="option-pills">
+            <button type="button" class="pill-choice selected" data-slot="10:30 a. m. · Horario tranquilo">
+              <span>🌤️ 10:30 a. m.</span>
+              <span class="acc-badge">Paso despejado</span>
+            </button>
+            <button type="button" class="pill-choice" data-slot="03:30 p. m. · Horario tranquilo">
+              <span>☀️ 03:30 p. m.</span>
+              <span class="acc-badge">Horario tranquilo</span>
+            </button>
+          </div>
+          <div class="step-actions">
+            <button type="button" id="btn-prev-1" class="btn-outline">⬅️ Atrás</button>
+            <button type="button" id="btn-next-3" class="btn-primary">✅ Confirmar</button>
+          </div>
+        </div>
+
+        <div id="step-3" class="card hidden-step">
+          <div class="badge-unlocked">
+            <div class="badge-medal" aria-hidden="true">🏅</div>
+            <strong>Insignia "Primer Paso Activo" desbloqueada</strong>
+          </div>
+          <p id="booking-summary" style="font-weight: 700; color: #0F2C59;"></p>
+          <div class="confirmation-box">
+            Código: AS-MOV-905 · Llega 10 minutos antes; nuestro equipo te recibirá en recepción sin costo adicional y te guiará hasta tu espacio.
+          </div>
+          <button type="button" id="btn-reset-steps" class="btn-outline">🔄 Nueva reserva</button>
+        </div>
+      </section>
+
+      <!-- 5. RECUADRO IA CON ASISTENTE DE VOZ -->
+      <section id="ai-box" class="ai-box">
+        <span class="ai-tag">✨ Sugerido por IA</span>
+        <p style="font-weight: 700; color: #0F2C59;">
+          Consulta por voz si tu sede elegida tiene ascensor operativo o reserva asistencia desde el ingreso.
+        </p>
+
+        <div id="mic-status" class="mic-status">Presiona el micrófono para hablar con el asistente</div>
+
+        <button type="button" id="btn-mic" class="btn-primary">🎙️ Hablar con el asistente</button>
+
+        <div class="ai-actions">
+          <button type="button" id="btn-repeat" class="btn-outline">🔁 Repetir</button>
+          <button type="button" id="btn-cancel" class="btn-secondary">✕ Cancelar</button>
+          <button type="button" id="btn-ai-why" class="btn-outline">❓ ¿Por qué?</button>
+          <button type="button" id="btn-ai-accept" class="btn-primary">✓ Aceptar</button>
+          <button type="button" id="btn-ai-dismiss" class="btn-secondary">✕ Descartar</button>
+        </div>
+
+        <div id="ai-explanation" class="ai-explanation">
+          La guía por voz y la verificación previa de rampas y ascensores evitan traslados innecesarios y garantizan un ingreso seguro.
+        </div>
+        <p id="ai-feedback" class="ai-feedback"></p>
+      </section>
+    </main>
+
+    <!-- 6. NAVEGACIÓN INFERIOR (3 SEGMENTOS) -->
+    <footer class="bottom-nav">
+      <a href="index.html" class="nav-item">
+        <span aria-hidden="true">⚡</span>
+        <span>Deporte Continuo</span>
+      </a>
+      <a href="segmento2.html" class="nav-item">
+        <span aria-hidden="true">🌱</span>
+        <span>Inicio Gradual</span>
+      </a>
+      <a href="segmento3.html" class="nav-item active" aria-current="page">
+        <span aria-hidden="true">♿</span>
+        <span>Movilidad</span>
+      </a>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

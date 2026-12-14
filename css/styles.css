@@ -1,0 +1,649 @@
+/* ==========================================================================
+   ACTIVA SPORT - 3 SEGMENTOS
+   - Segmento 1 (index.html): Deporte Continuo
+   - Segmento 2 (segmento2.html): Inicio / Retorno Gradual
+   - Segmento 3 (segmento3.html): Personas con Dificultades de Movilidad
+   Paleta 60-30-10:
+   - 60% Dominante: #F4F6F9 / #FFFFFF
+   - 30% Secundario: #0F2C59
+   - 10% Acento: #10B981
+   ========================================================================== */
+
+:root {
+  --bg-dominant: #F4F6F9;
+  --surface-white: #FFFFFF;
+  --brand-blue: #0F2C59;
+  --brand-blue-dark: #091D3D;
+  --brand-green: #10B981;
+  --brand-green-dark: #059669;
+  --brand-green-soft: #ECFDF5;
+  --text-main: #1E293B;
+  --text-muted: #475569;
+  --border-light: #CBD5E1;
+  --ai-bg: #EFF6FF;
+  --ai-border: #2563EB;
+  --font-scale: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #DCE3EC;
+  color: var(--text-main);
+  line-height: 1.5;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Contenedor tipo App Móvil centrado máx. 480px en escritorio */
+.app-shell {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--bg-dominant);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: 0 0 28px rgba(15, 44, 89, 0.14);
+  padding-bottom: 84px;
+  font-size: var(--font-scale);
+}
+
+/* ==========================================================================
+   1. ENCABEZADO (30% Azul deportivo #0F2C59)
+   ========================================================================== */
+.app-header {
+  background-color: var(--brand-blue);
+  color: #FFFFFF;
+  padding: 14px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(15, 44, 89, 0.2);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  padding: 3px;
+  object-fit: contain;
+}
+
+.brand-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 1.05em;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.screen-subtitle {
+  font-size: 0.78em;
+  color: #CBD5E1;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  cursor: pointer;
+  position: relative;
+}
+
+.icon-btn:hover,
+.icon-btn:focus {
+  background: rgba(255, 255, 255, 0.26);
+  outline: 2px solid #FFFFFF;
+}
+
+.notif-dot {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  width: 9px;
+  height: 9px;
+  background-color: var(--brand-green);
+  border: 2px solid var(--brand-blue);
+  border-radius: 50%;
+}
+
+/* Barra extra de accesibilidad en Segmento 3 */
+.a11y-toolbar {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.a11y-btn {
+  flex: 1;
+  min-height: 44px;
+  background-color: #FFFFFF;
+  color: var(--brand-blue);
+  border: 2px solid #FFFFFF;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+/* ==========================================================================
+   2. CONTENIDO PRINCIPAL, TÍTULOS Y BANNERS
+   ========================================================================== */
+.app-main {
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1;
+}
+
+.page-hero h1 {
+  font-size: 1.5em;
+  color: var(--brand-blue);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.status-banner {
+  background-color: var(--brand-green-soft);
+  border-left: 4px solid var(--brand-green);
+  color: #065F46;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9em;
+}
+
+.section-title {
+  font-size: 1.12em;
+  font-weight: 800;
+  color: var(--brand-blue);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   3. BUSCADOR, CHIPS Y BOTONES (10% Verde vibrante #10B981)
+   ========================================================================== */
+.search-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: var(--surface-white);
+  border: 2px solid var(--border-light);
+  border-radius: 10px;
+  padding: 4px 12px;
+}
+
+.search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 10px 6px;
+  font-size: 0.95em;
+  background: transparent;
+  color: var(--text-main);
+}
+
+.chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background-color: var(--surface-white);
+  color: var(--brand-blue);
+  border: 1.5px solid var(--brand-blue);
+  border-radius: 20px;
+  padding: 8px 14px;
+  font-size: 0.86em;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 38px;
+}
+
+.chip.active,
+.chip:hover {
+  background-color: var(--brand-blue);
+  color: #FFFFFF;
+}
+
+.card {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(15, 44, 89, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn-primary {
+  width: 100%;
+  min-height: 48px;
+  background-color: var(--brand-green);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-size: 1em;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-green-dark);
+}
+
+.btn-secondary {
+  min-height: 44px;
+  background-color: var(--brand-blue);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.92em;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+}
+
+.btn-outline {
+  min-height: 44px;
+  background-color: var(--surface-white);
+  color: var(--brand-blue);
+  border: 2px solid var(--brand-blue);
+  border-radius: 10px;
+  font-size: 0.92em;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+}
+
+/* ==========================================================================
+   4. COMPONENTES POR SEGMENTO
+   ========================================================================== */
+.progress-box {
+  background-color: var(--surface-white);
+  border: 1.5px solid var(--brand-blue);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 800;
+  color: var(--brand-blue);
+  font-size: 0.92em;
+  margin-bottom: 8px;
+}
+
+.progress-percent {
+  background-color: var(--brand-green-soft);
+  color: #065F46;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: 800;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background-color: #E2E8F0;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--brand-green);
+  border-radius: 99px;
+  transition: width 0.35s ease;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-weight: 700;
+  font-size: 0.92em;
+  color: var(--brand-blue);
+}
+
+.form-select,
+.form-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border-light);
+  border-radius: 10px;
+  font-size: 0.95em;
+  background-color: var(--surface-white);
+  color: var(--text-main);
+}
+
+.option-pills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.pill-choice {
+  border: 1.5px solid var(--border-light);
+  background-color: #F8FAFC;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 0.86em;
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pill-choice.selected {
+  border-color: var(--brand-green);
+  background-color: var(--brand-green-soft);
+  color: #065F46;
+  font-weight: 700;
+}
+
+.acc-badge {
+  display: inline-block;
+  background-color: #DCFCE7;
+  color: #166534;
+  font-size: 0.76em;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.hidden-step {
+  display: none;
+}
+
+.badge-unlocked {
+  background: linear-gradient(135deg, #0F2C59 0%, #1E40AF 100%);
+  color: #FFFFFF;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.badge-medal {
+  font-size: 1.9rem;
+  background-color: var(--brand-green);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirmation-box {
+  background-color: var(--brand-green-soft);
+  border: 1.5px dashed var(--brand-green);
+  color: #065F46;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.9em;
+  font-weight: 700;
+}
+
+.step-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.step-actions button {
+  flex: 1;
+}
+
+/* Lista de verificación de accesibilidad física */
+.access-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: #F8FAFC;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+}
+
+.access-checklist li {
+  font-size: 0.9em;
+  font-weight: 700;
+  color: #0F2C59;
+}
+
+/* ==========================================================================
+   5. RECUADRO IA (BORDE PUNTEADO)
+   ========================================================================== */
+.ai-box {
+  background-color: var(--ai-bg);
+  border: 2px dashed var(--ai-border);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-tag {
+  align-self: flex-start;
+  background-color: var(--brand-blue);
+  color: #FFFFFF;
+  font-size: 0.75em;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.ai-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ai-actions button {
+  flex: 1;
+}
+
+.ai-explanation {
+  display: none;
+  background-color: var(--surface-white);
+  border-left: 4px solid var(--ai-border);
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.88em;
+}
+
+.ai-explanation.visible {
+  display: block;
+}
+
+.ai-feedback {
+  font-weight: 700;
+  color: #065F46;
+  font-size: 0.9em;
+}
+
+.mic-status {
+  text-align: center;
+  font-weight: 800;
+  color: var(--brand-blue);
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* ==========================================================================
+   6. BARRA DE NAVEGACIÓN INFERIOR FIJA (3 SEGMENTOS)
+   ========================================================================== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--brand-blue);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 2px solid var(--brand-blue-dark);
+  z-index: 200;
+}
+
+.nav-item {
+  color: #CBD5E1;
+  text-decoration: none;
+  padding: 10px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 0.78em;
+  font-weight: 700;
+  min-height: 68px;
+  border-top: 4px solid transparent;
+  text-align: center;
+}
+
+.nav-item span[aria-hidden="true"] {
+  font-size: 1.25rem;
+}
+
+.nav-item:hover {
+  background-color: var(--brand-blue-dark);
+  color: #FFFFFF;
+}
+
+.nav-item.active {
+  color: #FFFFFF;
+  background-color: var(--brand-blue-dark);
+  border-top-color: var(--brand-green);
+}
+
+/* ==========================================================================
+   MODO ALTO CONTRASTE
+   ========================================================================== */
+body.high-contrast,
+body.high-contrast .app-shell,
+body.high-contrast .app-header,
+body.high-contrast .bottom-nav,
+body.high-contrast .card,
+body.high-contrast .progress-box,
+body.high-contrast .ai-box,
+body.high-contrast .status-banner,
+body.high-contrast .search-box,
+body.high-contrast .access-checklist,
+body.high-contrast .mic-status {
+  background-color: #000000 !important;
+  color: #FFFF00 !important;
+  border-color: #FFFF00 !important;
+}
+
+body.high-contrast button,
+body.high-contrast .btn-primary,
+body.high-contrast .btn-secondary,
+body.high-contrast .btn-outline,
+body.high-contrast .a11y-btn,
+body.high-contrast .chip,
+body.high-contrast .pill-choice {
+  background-color: #000000 !important;
+  color: #FFFF00 !important;
+  border: 2px solid #FFFF00 !important;
+}
+
+body.high-contrast .nav-item.active,
+body.high-contrast .chip.active,
+body.high-contrast .pill-choice.selected {
+  background-color: #FFFF00 !important;
+  color: #000000 !important;
+}
